@@ -1,6 +1,6 @@
 Welcome to the 5style wiki!
 5 Style V1.1
-Abhijeet Gokar and Yongqiang Peng
+Abhijeet Gokar 
 
 
 5 Style is an method that tries to solve a 3x3 cube in around 50-70 moves using just plain commutators. They can be used in 3BLD WCA event to reduce the time of execution. The main applicability of this method is for the MBLD WCA event since there is no restriction on the upper limit of cubes so we can continue building complexity to improve in MBLD event.
@@ -413,9 +413,9 @@ To prove that the best way to memorise a 3x3 , IMO is to not use such labels (2-
 
 Hi , I am Abhijeet. 
 
-I am 22 and studying Machine Learning and Theoretical Physics. I have been speedcubing for over 6 years , and I know how to solve a Rubik’s Cube since 2008. 
+I am 26 and studying Machine Learning and Theoretical Physics. I have been speedcubing for over 10 years , and I know how to solve a Rubik’s Cube since 2008. 
 
-You can contact me at: abunickabhiyoyo@gmail.com
+You can contact me at: abhijeet.ghodgaonkar@gmail.com
 
 
 Yongqiang Peng
